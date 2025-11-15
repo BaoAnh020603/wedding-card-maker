@@ -40,7 +40,7 @@
 
 ### 1. Clone Repository
 ```bash
-git clone <your-repo-url>
+git clone (https://github.com/BaoAnh020603/wedding-card-maker.git)
 cd wedding-card-maker
 ```
 

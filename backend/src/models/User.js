@@ -38,7 +38,10 @@ const userSchema = new mongoose.Schema({
     autoRenew: {
       type: Boolean,
       default: false
-    }
+    },
+    stripeCustomerId: String,
+    stripeSubscriptionId: String,
+    status: String
   },
   createdAt: {
     type: Date,

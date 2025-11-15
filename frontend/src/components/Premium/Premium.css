@@ -1,0 +1,253 @@
+/* Premium Badge */
+.premium-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.premium-badge.badge-small {
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+/* Premium Modal */
+.premium-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+.premium-modal {
+  background: white;
+  border-radius: 16px;
+  padding: 48px;
+  width: 90%;
+  max-width: 900px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.3s ease;
+}
+
+.premium-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.premium-icon {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 24px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0 8px 24px rgba(240, 147, 251, 0.4);
+}
+
+.premium-header h1 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.premium-header p {
+  font-size: 18px;
+  color: #666;
+}
+
+.plans-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.plan-card {
+  background: #f8f9fa;
+  border: 3px solid #e0e0e0;
+  border-radius: 16px;
+  padding: 32px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.plan-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.plan-card.selected {
+  background: linear-gradient(135deg, #fff5f7 0%, #ffe8f0 100%);
+  border-color: #f093fb;
+  box-shadow: 0 8px 24px rgba(240, 147, 251, 0.3);
+}
+
+.plan-card.popular {
+  border-color: #f5576c;
+}
+
+.popular-badge {
+  position: absolute;
+  top: -12px;
+  right: 24px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 4px 12px rgba(245, 87, 108, 0.3);
+}
+
+.plan-card h3 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.plan-price {
+  margin-bottom: 24px;
+}
+
+.original-price {
+  display: block;
+  font-size: 16px;
+  color: #999;
+  text-decoration: line-through;
+  margin-bottom: 4px;
+}
+
+.current-price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: 800;
+  color: #f5576c;
+}
+
+.period {
+  font-size: 18px;
+  color: #666;
+}
+
+.discount-badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 12px;
+  background: #4caf50;
+  color: white;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px 0;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  color: #555;
+  font-size: 15px;
+}
+
+.plan-features li svg {
+  color: #4caf50;
+  flex-shrink: 0;
+}
+
+.radio-indicator {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #e0e0e0;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.plan-card.selected .radio-indicator {
+  border-color: #f093fb;
+}
+
+.radio-dot {
+  width: 12px;
+  height: 12px;
+  background: #f093fb;
+  border-radius: 50%;
+  animation: scaleIn 0.3s ease;
+}
+
+.btn-full {
+  width: 100%;
+  justify-content: center;
+}
+
+.terms {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+  margin-top: 16px;
+}
+
+.terms a {
+  color: #f5576c;
+  text-decoration: none;
+}
+
+.terms a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .premium-modal {
+    padding: 32px 24px;
+  }
+
+  .plans-container {
+    grid-template-columns: 1fr;
+  }
+
+  .premium-header h1 {
+    font-size: 24px;
+  }
+
+  .premium-header p {
+    font-size: 16px;
+  }
+}
